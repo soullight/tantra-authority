@@ -36,8 +36,8 @@ const REDIRECTS = {
   "/psychological-clitorectomy.html": "/psychological-clitorectomy-v2.html",
   "/reading-unlimited-30d.html": "/reading-unlimited-30d-v2.html",
   "/work-with-lawrence.html": "/work-with-lawrence-v2.html",
-  "/index.html": "/v4/",
-  "/": "/v4/",
+  "/index.html": "/v5/",
+  "/": "/v5/",
   "/yt/yoni/index.html": "/yt/yoni-v4/",
   "/yt/yoni-v2/index.html": "/yt/yoni-v4/",
   "/yt/yoni-v3": "/yt/yoni-v4/",
@@ -61,6 +61,9 @@ const REDIRECTS = {
   "/yt/beginners-v2/": "/yt/beginners-v3/",
   "/yt/beginners-v2/index.html": "/yt/beginners-v3/",
   "/checkout-v2.html": "/checkout-v3.html",
+  "/v4": "/v5/",
+  "/v4/": "/v5/",
+  "/v4/index.html": "/v5/",
 };
 
 export default {
