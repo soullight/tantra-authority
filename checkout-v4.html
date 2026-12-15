@@ -271,7 +271,7 @@ function lockReadingInputs(locked){ emailEl.disabled=locked; if(codeEl) codeEl.d
     }
 
     clover = new Clover(cfgRes.publicToken, cfgRes.merchantId ? { merchantId: cfgRes.merchantId } : undefined);
-    const card = clover.elements().create("CARD");
+    const card = clover.elements().create("CARD", { body: { fontFamily: "Inter, -apple-system, sans-serif" }, input: { fontSize: "16px", height: "40px", padding: "8px 4px" } }); // v4: bigger tap targets on phones (default fields render 16px tall)
     card.mount("#card-element");
     cardMounted = true;
     form.style.display = "block";
