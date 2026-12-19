@@ -1,0 +1,28 @@
+/* Tweet turnstile for tantra-authority.com/v5/ — v1, 2026-12-19. Scoped to .tt-*; does not touch site styles. */
+.tt{max-width:760px;margin:8px auto 0;padding:0 24px}
+.tt-box{background:#fff;border:1px solid rgba(0,0,0,.08);border-top:3px solid #c9a227;border-radius:8px;padding:22px 24px 18px;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.tt-title{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#8b3a3a;margin:0 0 14px;font-weight:700}
+.tt-viewport{overflow:hidden;touch-action:pan-y}
+.tt-track{display:flex;align-items:stretch;transition:transform .55s cubic-bezier(.22,.61,.36,1);will-change:transform}
+.tt-card{flex:0 0 100%;min-width:100%;box-sizing:border-box;display:flex;flex-direction:column;padding:2px 2px 0}
+.tt-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.tt-avatar{width:44px;height:44px;border-radius:50%;background:#1a1a1a;color:#c9a227;display:flex;align-items:center;justify-content:center;font-family:'Inter',sans-serif;font-weight:700;font-size:15px;letter-spacing:.04em;flex:0 0 44px}
+.tt-name{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-weight:700;font-size:16px;color:#1a1a1a;line-height:1.2}
+.tt-handle{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-size:14px;color:#6b6b6b;line-height:1.3}
+.tt-x{margin-left:auto;color:#1a1a1a;display:flex}
+.tt-text{white-space:pre-line;font-size:19px;line-height:1.55;color:#1a1a1a;margin:0 0 12px;overflow-wrap:anywhere}
+.tt-card.tt-long .tt-text{font-size:17px;line-height:1.5}
+.tt-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-size:14px;color:#6b6b6b;border-top:1px solid rgba(0,0,0,.06);padding-top:10px}
+.tt-meta a{color:#8b3a3a;font-weight:600}
+.tt-controls{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:14px}
+.tt-btn{width:38px;height:38px;border-radius:50%;border:1px solid rgba(201,162,39,.6);background:#fff;color:#1a1a1a;font-size:20px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.tt-btn:hover,.tt-btn:focus-visible{background:#c9a227;color:#111;outline:none}
+.tt-dots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;max-width:78%}
+.tt-dot{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:rgba(0,0,0,.18);cursor:pointer}
+.tt-dot[aria-current="true"]{background:#c9a227;transform:scale(1.3)}
+.tt-follow{display:flex;justify-content:center;margin-top:14px}
+.tt-follow a{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-weight:700;font-size:15px;background:#1a1a1a;color:#fff;text-decoration:none;padding:10px 20px;border-radius:999px;display:inline-flex;align-items:center;gap:8px}
+.tt-follow a:hover{background:#8b3a3a;color:#fff}
+.tt-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.tt-track{transition:none}}
+@media (max-width:720px){.tt-box{padding:18px 16px 16px}.tt-text{font-size:17.5px}.tt-card.tt-long .tt-text{font-size:16px}}
