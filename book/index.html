@@ -94,7 +94,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   try{
     var u=(window.TA_BOOK&&window.TA_BOOK.amazonUrl)||'';
     var b=document.getElementById('buybook');
-    if(u&&b){b.href=u;b.removeAttribute('aria-disabled');b.removeAttribute('data-placeholder');b.textContent='Buy the book';}
+    if(u&&b){b.href=u;b.removeAttribute('aria-disabled');b.removeAttribute('data-placeholder');b.textContent=window.TA_BOOK.preorder?'Preorder Kindle on Amazon — $2.99':'Buy the book';}
     else if(b){b.addEventListener('click',function(e){e.preventDefault();});}
   }catch(_){}
 })();
