@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WTXBXKTS');</script>
+<!-- End Google Tag Manager -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop — Tantra Authority</title>
+<meta name="description" content="Lawrence Lanoff's tantra courses, books, and practice audio — published by The Naked Press. Lifetime access. No spiritual markup, no certification mills.">
+<meta name="author" content="Lawrence Lanoff">
+<link rel="canonical" href="https://tantra-authority.com/shop.html">
+<meta property="og:title" content="Shop — Tantra Authority">
+<meta property="og:description" content="Lawrence Lanoff's tantra courses, books, and practice audio — published by The Naked Press. Lifetime access.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tantra-authority.com/shop.html">
+<meta property="og:site_name" content="Tantra Authority">
+<meta property="og:image" content="https://tantra-authority.com/assets/og-default.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://tantra-authority.com/assets/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shop — Tantra Authority">
+<meta name="twitter:description" content="Lawrence Lanoff's tantra courses, books, and practice audio — published by The Naked Press.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<!-- Product catalog JSON-LD is generated from the same array the page renders from (see bottom of file). -->
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WTXBXKTS"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<header class="site-header">
+  <div class="site-header-inner">
+    <a href="index.html" class="site-logo">TANTRA <span>AUTHORITY</span></a>
+    <nav class="site-nav">
+      <a href="index.html">Articles</a>
+      <a href="featured.html">Featured</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="directory.html">Directory</a>
+      <a href="shop.html">Shop</a>
+      <a href="test.html" class="nav-cta">🧠 Take the Test</a>
+      <a href="ask.html">Ask</a>
+      <a href="book.html">The Book</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+  /* ---- Shop v2: wide, scannable, instrumented. Breaks out of the 720px reading column. ---- */
+  main.shop { max-width: 1140px; }
+  .shop-intro { text-align:center; padding: 8px 0 4px; }
+  .shop-intro h1 { margin: .2em 0 .15em; }
+  .shop-intro p { color: var(--text-muted); max-width: 40em; margin: 0 auto; font-size: 1.05em; }
+
+  /* Featured strip — the data-driven slot (default order = current top click-interest;
+     the Nevada optimizer can reorder by flipping KV later). */
+  .featured-wrap { margin: 30px 0 8px; }
+  .featured-wrap .kicker { font-family:'Inter',sans-serif; font-size:11px; font-weight:700; letter-spacing:3px;
+    text-transform:uppercase; color:var(--gold); margin:0 0 14px; }
+  .featured-grid { display:grid; grid-template-columns: repeat(4, 1fr); gap:18px; }
+  @media (max-width:980px){ .featured-grid { grid-template-columns: repeat(2,1fr); } }
+  .feat-card { position:relative; display:flex; flex-direction:column; background:var(--bg-card);
+    border:1px solid var(--border); border-radius:14px; overflow:hidden; box-shadow:0 10px 30px rgba(40,20,20,.10);
+    transition:transform .15s, box-shadow .15s; }
+  .feat-card:hover { transform:translateY(-3px); box-shadow:0 16px 40px rgba(40,20,20,.18); }
+  .feat-card .ph { aspect-ratio: 16/10; background:#efe9e0 center/cover no-repeat; }
+  .feat-card .fc-body { padding:18px 18px 20px; display:flex; flex-direction:column; flex:1; }
+  .feat-card .fc-eyebrow { font-family:'Inter',sans-serif; font-size:10px; font-weight:700; letter-spacing:2px;
+    text-transform:uppercase; color:var(--accent); margin:0 0 6px; }
+  .feat-card h3 { font-size:21px; margin:0 0 8px; line-height:1.2; }
+  .feat-card .fc-desc { color:var(--text-muted); font-size:15px; line-height:1.5; margin:0 0 14px; flex:1; }
+  .feat-card .fc-foot { display:flex; align-items:center; justify-content:space-between; gap:10px; }
+  .feat-card .price { font-size:1.3em; font-weight:700; color:var(--accent); white-space:nowrap; }
+  .feat-card .price small { font-size:.55em; font-weight:400; color:var(--text-muted); display:block; letter-spacing:.3px; }
+
+  /* Filter + sort bar */
+  .shopbar { position:sticky; top:64px; z-index:20; background:rgba(250,248,244,.92); backdrop-filter:blur(8px);
+    padding:16px 0 12px; margin:26px 0 6px; border-bottom:1px solid var(--border); }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; }
+  .chip { font-family:'Inter',sans-serif; font-size:13px; font-weight:600; letter-spacing:.3px;
+    background:var(--bg-card); border:1px solid var(--border); color:var(--text-muted);
+    border-radius:999px; padding:8px 16px; cursor:pointer; transition:all .12s; }
+  .chip:hover { border-color:var(--accent-soft); color:var(--text); }
+  .chip.active { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .shopbar-row { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+  .sortsel { font-family:'Inter',sans-serif; font-size:13px; background:var(--bg-card); border:1px solid var(--border);
+    color:var(--text); border-radius:8px; padding:8px 12px; cursor:pointer; }
+  .shopcount { font-family:'Inter',sans-serif; font-size:13px; color:var(--text-muted); }
+
+  /* Main product grid */
+  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(238px,1fr)); gap:18px; margin:22px 0 8px; }
+  .card { display:flex; flex-direction:column; background:var(--bg-card); border:1px solid var(--border);
+    border-radius:12px; overflow:hidden; transition:transform .14s, box-shadow .14s, border-color .14s; }
+  .card:hover { transform:translateY(-2px); box-shadow:0 12px 30px rgba(40,20,20,.14); border-color:var(--accent-soft); }
+  .card .ph { aspect-ratio: 1/1; background:#efe9e0 center/cover no-repeat; }
+  .card .c-body { padding:14px 15px 16px; display:flex; flex-direction:column; flex:1; }
+  .card .c-eyebrow { font-family:'Inter',sans-serif; font-size:9.5px; font-weight:700; letter-spacing:1.5px;
+    text-transform:uppercase; color:var(--accent); margin:0 0 5px; min-height:12px; }
+  .card h3 { font-size:17px; margin:0 0 6px; line-height:1.22; }
+  .card .c-desc { color:var(--text-muted); font-size:13.5px; line-height:1.45; margin:0 0 10px; flex:1; }
+  .card .c-fmt { font-family:'Inter',sans-serif; font-size:11.5px; color:var(--text-muted); opacity:.85; margin:0 0 12px; }
+  .card .c-foot { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-top:auto; }
+  .card .price { font-size:1.15em; font-weight:700; color:var(--accent); white-space:nowrap; }
+  .card .price small { font-size:.55em; font-weight:400; color:var(--text-muted); display:block; }
+  .card .buy { font-family:'Inter',sans-serif; font-size:11.5px; font-weight:700; letter-spacing:.8px;
+    text-transform:uppercase; text-decoration:none; background:var(--accent); color:#fff; padding:10px 16px;
+    border-radius:6px; transition:background .12s; white-space:nowrap; }
+  .card .buy:hover { background:var(--gold); }
+  .card .amz { display:block; font-family:'Inter',sans-serif; font-size:11px; margin-top:9px; opacity:.8; }
+  .badge { display:inline-block; font-family:'Inter',sans-serif; font-size:9px; font-weight:700; letter-spacing:1px;
+    text-transform:uppercase; background:var(--gold); color:#fff; padding:3px 7px; border-radius:4px; margin-bottom:8px; }
+
+  .card .c-quote { font-size:12.5px; font-style:italic; color:var(--text-muted); line-height:1.45; margin:0 0 10px;
+    border-left:2px solid var(--gold); padding-left:9px; }
+
+  /* Reader quotes — REAL testimonials from the praise pages of A Course in Freedom (2007). Verbatim; never invented. */
+  .quotes-wrap { margin:34px 0 6px; }
+  .quotes-wrap .kicker { font-family:'Inter',sans-serif; font-size:11px; font-weight:700; letter-spacing:3px;
+    text-transform:uppercase; color:var(--gold); margin:0 0 14px; }
+  .quotes-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+  @media (max-width:860px){ .quotes-grid { grid-template-columns:1fr; } }
+  .quote-card { background:var(--bg-card); border:1px solid var(--border); border-radius:12px; padding:18px 20px; }
+  .quote-card p { font-style:italic; font-size:15px; line-height:1.55; margin:0 0 10px; }
+  .quote-card .who { font-family:'Inter',sans-serif; font-size:12.5px; color:var(--text-muted); }
+
+  .more-line { text-align:center; color:var(--text-muted); font-family:'Inter',sans-serif; font-size:14px;
+    margin:34px 0 10px; }
+  .recover { text-align:center; font-family:'Inter',sans-serif; font-size:13px; opacity:.8; margin:6px 0 0; }
+
+  @media (max-width:640px){
+    main.shop { padding:24px 14px 56px; }
+    .grid { grid-template-columns: repeat(auto-fill, minmax(150px,1fr)); gap:12px; }
+    .card h3 { font-size:15px; } .card .c-desc { display:none; } /* tighter on phone — title+price+buy */
+    .shopbar { top:0; } .featured-grid { grid-template-columns:1fr; }
+  }
+</style>
+
+<main class="shop">
+
+  <section class="shop-intro">
+    <h1>Shop</h1>
+    <p id="shop-sub">Lawrence Lanoff's courses, books, and practice audio — published by The Naked Press. Lifetime access.</p>
+    <p style="font-family:'Inter',sans-serif;font-size:13px;color:var(--gold);font-weight:600;margin:6px 0 0;">🛡️ Every purchase backed by a 30-day, no-questions money-back guarantee.</p>
+  </section>
+
+  <div class="featured-wrap">
+    <p class="kicker">★ Start here</p>
+    <div class="featured-grid" id="featured"></div>
+  </div>
+
+  <!-- REAL reader testimonials — verbatim from the praise pages of A Course in Freedom (2007). Do not invent or paraphrase. -->
+  <div class="quotes-wrap">
+    <p class="kicker">What readers say</p>
+    <div class="quotes-grid">
+      <div class="quote-card">
+        <p>“Lawrence is red-hot, and so are his radical ideas. This book and his teachings have literally changed my life.”</p>
+        <div class="who">— Kelly Russ, massage therapist &amp; yoga instructor · <i>A Course in Freedom</i></div>
+      </div>
+      <div class="quote-card">
+        <p>“Everything man has ever built has just been un-built within these pages.”</p>
+        <div class="who">— Kelso Coleman · <i>A Course in Freedom</i></div>
+      </div>
+      <div class="quote-card">
+        <p>“Lawrence’s workshops are amazing. He has a way of extending truth that is incredibly real and honest.”</p>
+        <div class="who">— Rita T. Henry, Inner Prosperity Inc</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="shopbar">
+    <div class="shopbar-row">
+      <div class="chips" id="chips"></div>
+      <div style="display:flex;align-items:center;gap:12px;">
+        <span class="shopcount" id="count"></span>
+        <select class="sortsel" id="sort" aria-label="Sort products">
+          <option value="featured">Sort: Featured</option>
+          <option value="low">Price: low → high</option>
+          <option value="high">Price: high → low</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid" id="grid"></div>
+  <p class="recover">Already bought something? <a href="access.html">Recover your access link →</a></p>
+
+  <div class="cta-card" style="margin-top:48px;">
+    <div class="eyebrow">From The Naked Press</div>
+    <h3>Beyond the Myth: The Definitive Guide to Modern Tantra</h3>
+    <p>By Lawrence Lanoff. The full system — every practice, the physiology, the history, the cult-avoidance chapter readers tend to need most. Kindle releases December 24, 2026.</p>
+    <a href="https://amzn.to/4fQKLq1" class="cta-button">Preorder Kindle on Amazon — $2.99</a>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div>Tantra Authority — published by <a href="https://thenaked.press">The Naked Press</a></div>
+</footer>
+
+<script>
+/* ============================================================================
+   ONE catalog array → renders the featured strip + grid + JSON-LD.
+   - audience: men | women | couples | all   (visitor self-sorts; we measure the picks)
+   - feat: true marks the data-driven featured slot (current top click-interest).
+   - Buy links go straight to checkout (robust). A non-blocking beacon logs the
+     shop-card click + the active filter to the SAME tracker the price test uses,
+     so "who actually shops" becomes data instead of anyone's guess.
+   ========================================================================= */
+const PRODUCTS = [
+  // featured (default order = live click-interest: energy-sex / tantra-x / chakra-healing, + the $6.99 front door)
+  {id:"energy-sex", t:"Energy Sex — The Complete Course", a:"all", type:"course", p:997, img:"cover-energy-sex.png", eye:"The flagship", feat:true,
+   d:"Arousal, devotion and exchange moving through attention, breath and presence — contact optional. The full course, start to finish.", fmt:"Full video + audio course — streaming + download."},
+  {id:"tantra-x", t:"Tantra X", a:"men", type:"course", p:197, img:"cover-tantra-x.png", eye:"Foundational · for men", feat:true,
+   d:"Sexual mastery for men without the mythology — the core formula: mindset, technique, lasting longer, the language of better sex.", fmt:"9 video volumes + audio + written guides."},
+  {id:"chakra-healing", t:"Chakra Healing", a:"all", type:"course", p:197, img:"cover-chakra-healing.png", eye:"A deep dive · for anyone", feat:true,
+   d:"28 guided chakra meditations — clear what's stuck, come home to the body, feel safe enough to open. No dogma. Press play.", fmt:"28 guided audio sessions — streaming + download."},
+  {id:"infinite-mind", t:"Infinite Mind", a:"all", type:"course", p:197, img:"cover-infinite-mind.png", eye:"Free your mind · for anyone", feat:true,
+   d:"The course Lawrence almost forgot he made. Your mind is a story-making machine — see how it builds your fears, your self, your shame, and you can build something better. Eleven sessions to free your head and come home to your body.", fmt:"11 video sessions — streaming + download."},
+  {id:"hard-alone-soft-with-her", t:"Hard Alone, Soft With Her", a:"men", type:"book", p:6.99, img:"cover-hard-alone-soft-with-her.jpg", eye:"eBook · the $7 way in", feat:true,
+   d:"Hard alone but soft with her? Your body already proved it isn't your body. The real reason — and how to stay hard, without pills.", fmt:"eBook (ePub + PDF) — instant download."},
+  {id:"complete-ebook-library", t:"The Complete eBook Library", a:"all", type:"book", p:97, img:"cover-complete-ebook-library.jpg", eye:"Best value · all 13 eBooks", feat:true,
+   d:"Every Lawrence Lanoff eBook in one purchase — all 13 titles, $175 bought separately. One payment, one access page, a lifetime link to each book.", fmt:"13 eBooks (PDF + ePub) — instant access to all.",
+   q:"“I read a few pages of Lawrence’s book every night before I go to sleep… Make this book your bible. It’s all you need!!” — Marcia Slawson, on A Course in Freedom (included)"},
+
+  // men
+  {id:"get-out-of-your-head", t:"Get Out of Your Head", a:"men", type:"course", p:197, img:"cover-get-out-of-your-head.jpg", eye:"The full course · for men",
+   d:"Ten nights, one lesson each, that walk you out of your head and back into the room with her. The equipment was always fine.", fmt:"10 video lessons (~3 hrs) + hypnosis + the book."},
+  {id:"tantra-x-university", t:"Tantra X University", a:"men", type:"course", p:997, img:"cover-tantra-x-university.png", eye:"Advanced · for men",
+   d:"The complete advanced course — eight in-depth modules, live interviews and demonstrations, workbooks for every module.", fmt:"8 modules video + audio + interviews + 8 workbooks."},
+  {id:"sexual-superpowers", t:"Sexual Superpowers", a:"men", type:"course", p:497, img:"cover-sexual-superpowers-2.png", eye:"The powerhouse",
+   d:"The master class — Lawrence's best techniques in one place. Erotic hypnosis, the body skills, reframing porn and shame, mindset.", fmt:"47 video + audio lessons — streaming + download."},
+  {id:"sexual-charisma", t:"Sexual Charisma", a:"men", type:"course", p:197, img:"cover-sexual-charisma.png", eye:"Presence & magnetism",
+   d:"A seven-day series on the way a person walks into a room and changes it. Not tricks — how to inhabit yourself so attraction follows.", fmt:"7 video sessions — streaming + download."},
+  {id:"50-laws-of-sexual-power", t:"50 Laws of Sexual Power", a:"men", type:"audio", p:29.97, img:"cover-50-laws-of-sexual-power.png", eye:"Audio course",
+   d:"The complete audio course — fifty laws of erotic power, in Lawrence's own voice. The real rules nobody taught you.", fmt:"Multi-volume audio course — streaming + download."},
+
+  {id:"rsa-10-day-course", t:"Radical Self Acceptance — 10-Day Video Course", a:"all", type:"course", p:147, img:"cover-radical-self-acceptance.png", eye:"Ten days. Your own pace.",
+   d:"Ten original video sessions with Lawrence Lanoff. Explore what you want, physicality, meditation, pleasure, and bringing the practice into everyday life.", fmt:"10 recorded video sessions — streaming + download. $147 once."},
+
+  // women
+  {id:"tantra-xo", t:"Tantra XO", a:"women", type:"course", p:197, img:"cover-tantra-xo.png", eye:"For women",
+   d:"The full nine-volume course for women — the body, the beliefs, the boundaries, the reclaiming. Yours, at your own pace.", fmt:"9 volumes — video + audio + 15 workbooks."},
+  {id:"radical-self-acceptance", t:"Radical Self Acceptance", a:"women", type:"workshop", p:19.97, img:"cover-radical-self-acceptance.png", eye:"Recorded audio workshop",
+   d:"A recorded workshop on radical self-acceptance and female sexuality — dropping the shame and meeting yourself exactly as you are.", fmt:"1 recorded audio workshop — streaming + download."},
+
+  // couples
+  {id:"open-relationship-blueprint", t:"The Open Relationship Blueprint", a:"couples", type:"course", p:197, img:"cover-open-relationship-blueprint.png", eye:"Open relationships",
+   d:"The complete system for opening a relationship without blowing it up — safety, boundaries, jealousy, ownership vs. openship.", fmt:"18 modules — video + audio + 6 bonuses."},
+
+  // books (all)
+  {id:"course-in-freedom", t:"A Course in Freedom", a:"all", type:"book", p:19.97, img:"cover-course-in-freedom.jpg", eye:"eBook",
+   d:"The foundational book underneath all of it — how inherited mythology runs the mind, and how to take your power back.", fmt:"eBook — PDF + ePub.", amz:"https://amzn.to/4e2CDCl",
+   q:"“Everything man has ever built has just been un-built within these pages.” — Kelso Coleman"},
+  {id:"tantra-for-women-book", t:"Tantra for Women", a:"women", type:"book", p:19.97, img:"cover-tantra-for-women-book.jpg", eye:"eBook",
+   d:"Get out of your head and into your body — the warm, plain-spoken beginner's guide to deeper pleasure and present sex.", fmt:"eBook — PDF + ePub.", amz:"https://www.amazon.com/dp/B0H567LK3F"},
+  {id:"chakra-healing-book", t:"Chakra Healing (Book)", a:"all", type:"book", p:19.97, img:"cover-chakra-healing-book.jpg", eye:"eBook",
+   d:"Come home to your body, one center at a time — a clear, permission-first guide to feeling and balancing your seven chakras.", fmt:"eBook — PDF + ePub.", amz:"https://amzn.to/3S9ZnaX"},
+  {id:"mind-stop-book", t:"Mind Stop", a:"all", type:"book", p:9.99, img:"cover-mind-stop-book.jpg", eye:"eBook",
+   d:"How to stop the noise inside your head — where the chatter comes from, why it grabs you, and how to put the volume in your hands.", fmt:"eBook — PDF + ePub."},
+  {id:"free-yourself-from-fear-book", t:"Free Yourself From Fear", a:"all", type:"book", p:9.99, img:"cover-free-yourself-from-fear-book.jpg", eye:"eBook",
+   d:"How to quiet anxiety and come home to calm — the machine behind fear, and how to live free of the kind that runs your life.", fmt:"eBook — PDF + ePub."},
+  {id:"prophets-training-manual", t:"The Prophets Training Manual", a:"all", type:"book", p:14.97, img:"cover-prophets-training-manual.png", eye:"eBook + PDF",
+   d:"The written manual — Lawrence's training for stepping into your own power. Instant download, yours to keep.", fmt:"eBook (ePub + PDF) — instant download."},
+  {id:"psychological-clitorectomy-book", t:"The Psychological Clitorectomy", a:"women", type:"book", p:14.97, img:"cover-psychological-clitorectomy-web.jpg", eye:"Illustrated eBook · 18 plates",
+   d:"Religion did this. Fear of female sexuality did this. The exact mechanism — blame, shame, guilt, exclusion — named plainly, and how to take your body back.", fmt:"eBook (ePub + PDF), 18 illustrated plates — instant download.", amz:"https://www.amazon.com/dp/B0H8KZ1LHY"},
+  {id:"pleasure-mindset-book", t:"The Pleasure Mindset", a:"all", type:"book", p:6.99, img:"cover-pleasure-mindset-web.jpg", eye:"Illustrated eBook",
+   d:"Nothing is wrong with you. 15 short chapters, one principle and one tiny practice each — the wide front door back to feeling good, without the guilt.", fmt:"eBook (ePub), illustrated — instant download."},
+
+  // audio / meditation (all)
+  {id:"5-minute-meditation", t:"The 5-Minute Meditation", a:"all", type:"course", p:19.97, img:"cover-5-minute-meditation.png", eye:"Meditation course",
+   d:"The no-bullshit guide to conditioning ecstasy, bliss and pleasure in minutes a day — the blueprint and the 30-day challenge.", fmt:"Video course + PDF blueprint."},
+  {id:"meditations-vol1", t:"The Meditations, Vol. 1", a:"all", type:"audio", p:24.97, img:"cover-meditations-vol1.png", eye:"Guided practice audio",
+   d:"Four guided journeys from Lawrence's mastered library — flow, the mirror body, body sense, and the masterful-lover mindset.", fmt:"4 guided audio sessions — streaming + download."},
+  {id:"prophets", t:"Prophets", a:"all", type:"audio", p:29.97, img:"cover-prophets.png", eye:"Guided audio · expansion",
+   d:"The expansion series — deep guided journeys into your own power and the field beyond the small self.", fmt:"3 guided audio sessions — streaming + download."},
+  {id:"stir-integration", t:"Stir Integration — Live Workshop", a:"all", type:"workshop", p:29.97, img:"cover-stir-integration.png", eye:"Live workshop · ~97 min",
+   d:"A full live integration workshop with Lawrence — the long-form work, recorded in the room. The real thing, start to finish.", fmt:"1 full workshop (~97 min) — streaming + download.",
+   q:"“It is an honor to call Lawrence my teacher. I also call him a stir stick.” — Rita T. Henry, Inner Prosperity Inc"},
+  {id:"energetic-reality", t:"Energetic Reality", a:"all", type:"audio", p:19.97, img:"cover-energetic-reality.png", eye:"Guided practice audio",
+   d:"Drop beneath the physical into the field everything is made of — energetic reality, the live session, universal expansion.", fmt:"3 guided audio sessions — streaming + download."},
+  {id:"deep-clearing", t:"Deep Clearing", a:"all", type:"audio", p:19.97, img:"cover-deep-clearing.png", eye:"Guided audio · clearing",
+   d:"Two of the deepest journeys — clearing karmic patterning, and death and rebirth. For when you're ready to put it down.", fmt:"2 guided audio sessions — streaming + download."},
+  {id:"cashflow-code", t:"The Cash Flow Code", a:"all", type:"audio", p:19.97, img:"cover-cashflow-code.png", eye:"Guided audio · abundance",
+   d:"Two guided activations to clear the fear around money and open the channel. Money is energy; this is how you stop blocking it.", fmt:"2 guided audio sessions — streaming + download.",
+   q:"“Lawrence is a master energy tracker.” — Jim Lowitz, CEO – Permalean, Inc."},
+  {id:"heart-of-god", t:"Entering the Heart of God", a:"all", type:"audio", p:9.97, img:"cover-heart-of-god.png", eye:"Guided practice audio",
+   d:"A single deep guided meditation — into the heart of the whole thing. Drop in and let it carry you.", fmt:"1 guided audio session — streaming + download."},
+];
+
+const FILTERS = [
+  {k:"all",      label:"Everything"},
+  {k:"men",      label:"For Men"},
+  {k:"women",    label:"For Women"},
+  {k:"couples",  label:"For Couples"},
+  {k:"book",     label:"Books"},
+  {k:"audio",    label:"Audio & Meditation"},
+  {k:"under25",  label:"Under $25"},
+];
+
+const CHECKOUT = "checkout.html?product=";
+const TRACK = "https://lanoff-links.pages.dev/go?to="; // reused tracker (logs clk:to:<id>)
+let activeFilter = "all";
+
+function price(p){ return p % 1 === 0 ? "$"+p : "$"+p.toFixed(2); }
+
+/* non-blocking: record which filter a visitor chose — that's the men/women/etc data we don't have yet */
+function logFilter(k){ try{ navigator.sendBeacon && navigator.sendBeacon(
+  "https://lanoff-links.pages.dev/go?to=shopfilter&src=shop:"+k); }catch(e){} }
+
+function matchFilter(prod, k){
+  if(k==="all") return true;
+  if(k==="men"||k==="women"||k==="couples") return prod.a===k;
+  if(k==="book"||k==="audio") return prod.type===k || (k==="audio" && prod.type==="workshop");
+  if(k==="under25") return prod.p < 25;
+  return true;
+}
+
+function cardHTML(p){
+  const amz = p.amz ? `<a class="amz" href="${p.amz}" rel="nofollow sponsored" target="_blank">Prefer Amazon? →</a>` : "";
+  return `<div class="card">
+    <div class="ph" style="background-image:url('assets/${p.img}')"></div>
+    <div class="c-body">
+      <div class="c-eyebrow">${p.eye||""}</div>
+      <h3>${p.t}</h3>
+      <p class="c-desc">${p.d}</p>
+      ${p.q ? `<p class="c-quote">${p.q}</p>` : ""}
+      <p class="c-fmt">${p.fmt}</p>
+      <div class="c-foot">
+        <div class="price">${price(p.p)}<small>lifetime access</small></div>
+        <a class="buy" href="${CHECKOUT}${p.id}">Buy</a>
+      </div>
+      ${amz}
+    </div>
+  </div>`;
+}
+
+function featHTML(p){
+  return `<div class="feat-card">
+    <div class="ph" style="background-image:url('assets/${p.img}')"></div>
+    <div class="fc-body">
+      <div class="fc-eyebrow">${p.eye||""}</div>
+      <h3>${p.t}</h3>
+      <p class="fc-desc">${p.d}</p>
+      <div class="fc-foot">
+        <div class="price">${price(p.p)}<small>lifetime access</small></div>
+        <a class="buy" style="font-family:'Inter',sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;text-decoration:none;background:var(--accent);color:#fff;padding:11px 18px;border-radius:6px;" href="${CHECKOUT}${p.id}">Buy</a>
+      </div>
+    </div>
+  </div>`;
+}
+
+let FEATURED_OVERRIDE = null;   // set from the optimizer's data-ranked order (ab:shop:featured) when published
+function featuredList(){
+  if (FEATURED_OVERRIDE && FEATURED_OVERRIDE.length){
+    const byId = {}; PRODUCTS.forEach(p => byId[p.id] = p);
+    const l = FEATURED_OVERRIDE.map(id => byId[id]).filter(Boolean);
+    if (l.length) return l;
+  }
+  return PRODUCTS.filter(p => p.feat);   // curated default until the data says otherwise
+}
+function render(){
+  // featured strip
+  document.getElementById("featured").innerHTML = featuredList().map(featHTML).join("");
+  // chips
+  document.getElementById("chips").innerHTML = FILTERS.map(f =>
+    `<button class="chip${f.k===activeFilter?' active':''}" data-k="${f.k}">${f.label}</button>`).join("");
+  document.querySelectorAll(".chip").forEach(c => c.addEventListener("click", () => {
+    activeFilter = c.dataset.k; logFilter(activeFilter); render();
+    window.scrollTo({top: document.querySelector('.shopbar').offsetTop - 70, behavior:'smooth'});
+  }));
+  // grid
+  let list = PRODUCTS.filter(p => matchFilter(p, activeFilter));
+  const sort = document.getElementById("sort").value;
+  if(sort==="low") list = list.slice().sort((a,b)=>a.p-b.p);
+  else if(sort==="high") list = list.slice().sort((a,b)=>b.p-a.p);
+  document.getElementById("grid").innerHTML = list.map(cardHTML).join("");
+  document.getElementById("count").textContent = list.length + (list.length===1?" product":" products");
+}
+document.getElementById("sort").addEventListener("change", render);
+render();
+
+/* PRICE = server truth. Pull live prices from the SAME API checkout uses (and the
+   price-A/B machine controls), so a shop card can never disagree with the checkout —
+   kills the $19.97-on-shop / $6.99-at-checkout drift. Hardcoded values are the fallback. */
+(async function(){
+  try{
+    const r = await fetch("https://api.tantra-authority.com/api/products");
+    const d = await r.json();
+    const live = {}; (d.products||[]).forEach(p => { live[p.id] = p.priceCents; });
+    let changed = false;
+    PRODUCTS.forEach(p => { if (live[p.id] > 0 && Math.round(p.p*100) !== live[p.id]) { p.p = live[p.id]/100; changed = true; } });
+    if (changed) render();
+  }catch(e){}
+})();
+
+/* ============================================================================
+   FEATURED ORDER — data-ranked from real click counts by the Nevada optimizer.
+
+   The old sub-headline split-test lived here and is RETIRED 2026-08-03.
+   XPMT (registry key `tantra-authority-shop-headline`) now runs the real
+   headline test on this page, against the h1. Two simultaneous 50/50 headline
+   tests on one low-traffic page is four cells, and four cells on this traffic
+   resolves nothing — the exact over-slicing that stalled the quiz tests. This
+   one never resolved in ~6 weeks (ab:shop:headline was never decided), so it is
+   pinned to variant A, which is already the text in the static HTML above.
+   The featured-ranking override below is a separate feature and stays live. */
+(async function(){
+  let featured = null;
+  try {
+    const r = await fetch("https://lanoff-links.pages.dev/ab", { cache: "no-store" });
+    const ab = await r.json();
+    if (Array.isArray(ab["ab:shop:featured"]) && ab["ab:shop:featured"].length) featured = ab["ab:shop:featured"];
+  } catch(e){}
+  if (featured) { FEATURED_OVERRIDE = featured; render(); }
+})();
+
+/* machine-readable catalog for AI shopping agents — generated from PRODUCTS */
+(function(){
+  const ld = { "@context":"https://schema.org","@type":"ItemList","name":"Tantra Authority — Shop",
+    itemListElement: PRODUCTS.map(p => ({ "@type":"Product", name:p.t,
+      category: p.type.charAt(0).toUpperCase()+p.type.slice(1),
+      brand:{"@type":"Brand","name":"The Naked Press"}, description:p.d,
+      image:"https://tantra-authority.com/assets/"+p.img,
+      url:"https://tantra-authority.com/checkout.html?product="+p.id,
+      offers:{"@type":"Offer", price:p.p.toFixed(2), priceCurrency:"USD",
+        availability:"https://schema.org/InStock",
+        url:"https://tantra-authority.com/checkout.html?product="+p.id} })) };
+  const s = document.createElement("script"); s.type="application/ld+json";
+  s.textContent = JSON.stringify(ld); document.head.appendChild(s);
+})();
+</script>
+
+<!-- XPMT split-testing. Fails silent: an experiment can never break this page. -->
+<script src="https://xpmt.soullight.workers.dev/t.js" data-prop="tantra-authority" defer></script>
+
+</body>
+</html>

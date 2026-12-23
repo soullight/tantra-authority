@@ -164,7 +164,7 @@ function money(cents) { return "$" + (cents / 100).toFixed(2); }
 const BUMP_ID = "heart-of-god", BUMP_CENTS = 997;
 const bumpArm = Math.random() < 0.5 ? "A" : "B";
 let bumpShown = false, baseCents = 0;
-const beacon = (to, src) => { try { navigator.sendBeacon && navigator.sendBeacon("https://lanoff-links.pages.dev/go?to=" + to + "&src=" + src); } catch (e) {} };
+const beacon = (to, src) => { try { navigator.sendBeacon && navigator.sendBeacon("https://thenaked.press/go?to=" + to + "&src=" + src); } catch (e) {} };
 function payLabel() {
   const b = $("bump");
   go.textContent = "Pay " + money(baseCents + ((bumpShown && b && b.checked) ? BUMP_CENTS : 0));

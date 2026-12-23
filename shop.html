@@ -308,14 +308,14 @@ const FILTERS = [
 ];
 
 const CHECKOUT = "checkout.html?product=";
-const TRACK = "https://lanoff-links.pages.dev/go?to="; // reused tracker (logs clk:to:<id>)
+const TRACK = "https://thenaked.press/go?to="; // reused tracker (logs clk:to:<id>)
 let activeFilter = "all";
 
 function price(p){ return p % 1 === 0 ? "$"+p : "$"+p.toFixed(2); }
 
 /* non-blocking: record which filter a visitor chose — that's the men/women/etc data we don't have yet */
 function logFilter(k){ try{ navigator.sendBeacon && navigator.sendBeacon(
-  "https://lanoff-links.pages.dev/go?to=shopfilter&src=shop:"+k); }catch(e){} }
+  "https://thenaked.press/go?to=shopfilter&src=shop:"+k); }catch(e){} }
 
 function matchFilter(prod, k){
   if(k==="all") return true;
@@ -417,7 +417,7 @@ render();
 (async function(){
   let featured = null;
   try {
-    const r = await fetch("https://lanoff-links.pages.dev/ab", { cache: "no-store" });
+    const r = await fetch("https://thenaked.press/ab", { cache: "no-store" });
     const ab = await r.json();
     if (Array.isArray(ab["ab:shop:featured"]) && ab["ab:shop:featured"].length) featured = ab["ab:shop:featured"];
   } catch(e){}
