@@ -261,7 +261,7 @@ function lockReadingInputs(locked){ emailEl.disabled=locked; if(codeEl) codeEl.d
       const proof=document.querySelectorAll('.guarantee');
       if(proof[1]) proof[1].hidden=true; // This testimonial refers to another book.
       const back=document.querySelector('.back');
-      if(back){ back.href='https://tantra-authority.com/test-v2.html'; back.textContent='Return to my card'; }
+      if(back){ back.href='https://tantra-authority.com/books/'; back.textContent='Return to books & readings'; }
       document.querySelector('.guarantee').innerHTML='30-day money-back guarantee. <a href="refunds.html">Read the refund policy</a>.';
       if (source.startsWith("buy:reading-")) beacon("qcheckout", source);
     }
@@ -273,7 +273,7 @@ function lockReadingInputs(locked){ emailEl.disabled=locked; if(codeEl) codeEl.d
       document.querySelector('.checkout-sub').textContent='The Pleasure Mindset by Lawrence Lanoff. Illustrated EPUB ebook + two guided MP3 meditations.';
       document.querySelector('.trust').innerHTML='<span>One payment · $6.99</span><span>Download after checkout</span>';
       const proof=document.querySelectorAll('.guarantee');if(proof[1])proof[1].hidden=true;
-      const back=document.querySelector('.back');if(back){back.href='https://tantra-authority.com/test-v2.html';back.textContent='Return to my reading';}
+      const back=document.querySelector('.back');if(back){back.href='https://tantra-authority.com/books/';back.textContent='Return to books & readings';}
       document.querySelector('.guarantee').innerHTML='30-day money-back guarantee. <a href="refunds.html">Read the refund policy</a>.';
     }
 
