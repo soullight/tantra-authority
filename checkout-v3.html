@@ -179,9 +179,10 @@ const BOOK_IDS = ["course-in-freedom","tantra-for-women-book","tantra-for-women-
 
 let product = null, clover = null, cardMounted = false;
 const QUESTION_BOOK='pleasure-mindset-book';
-function guardedProduct(p){return !!p&&(p.id.startsWith('reading-')||p.id===QUESTION_BOOK);}
+function guardedProduct(p){return !!p&&(p.id.startsWith('reading-')||p.id===QUESTION_BOOK||p.id==='rsa-10-day-interactive');}
 let readingCheckoutRecorded=false;
 function recordReadingCheckout(){
+  if(product?.id==='rsa-10-day-interactive')return;
   if(readingCheckoutRecorded || !guardedProduct(product)) return;
   const a=readingAttempt || checkoutAttribution();
   const book=product.id===QUESTION_BOOK;
@@ -368,8 +369,8 @@ go.addEventListener("click", async () => {
       if(isGuarded){
         try{saveReadingAttempt(null);}catch(_){}
         // The paid access link is available even if automatic navigation is interrupted.
-        form.style.display='none';say(product.id===QUESTION_BOOK?'Your ebook and meditations are ready.':'Your reading is ready.');done.style.display='block';
-        const access=document.createElement('a');access.textContent=product.id===QUESTION_BOOK?'Open my ebook and meditations':'Open and download my reading';access.href=data.accessUrl;
+        form.style.display='none';say(product.id==='rsa-10-day-interactive'?'Your interactive course is ready.':product.id===QUESTION_BOOK?'Your ebook and meditations are ready.':'Your reading is ready.');done.style.display='block';
+        const access=document.createElement('a');access.textContent=product.id==='rsa-10-day-interactive'?'Open my interactive course':product.id===QUESTION_BOOK?'Open my ebook and meditations':'Open and download my reading';access.href=data.accessUrl;
         done.replaceChildren(access);
         window.location=data.accessUrl;return;
       }
