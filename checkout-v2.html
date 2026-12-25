@@ -68,7 +68,7 @@
 
 <div class="checkout-wrap">
   <h1>Checkout</h1>
-  <p class="checkout-sub">One-time purchase · Lifetime access · No subscription.</p>
+  <p class="checkout-sub">One-time purchase · Access details depend on the product · No subscription.</p>
 
   <div class="checkout-card">
     <div class="prod-head">
@@ -178,6 +178,37 @@ const BOOK_IDS = ["course-in-freedom","tantra-for-women-book","tantra-for-women-
 
 let product = null, clover = null, cardMounted = false;
 const QUESTION_BOOK='pleasure-mindset-book';
+// Distinguish individual question-based readings from the separate 30-day pass.
+function readingKind(id) {
+  if (/^reading-(sovereign|architect|wild-one|magician|flame|oracle|dreamer|mystic)$/.test(id || "")) return "question";
+  if (id === "reading-unlimited-30d") return "pass";
+  return "other";
+}
+function readingCheckoutCopy(id) {
+  const kind = readingKind(id);
+  if (kind === "question") return {
+    heading: "Your personal reading",
+    subtitle: "One payment. Submit one question after checkout; your personal reading and card will be sent by email.",
+    trust: "<span>One question</span><span>Reading and card by email</span>",
+    paid: "Payment received. Continue to your private link to submit your question. If you do not see a question form, check your purchase email or contact support. Do not pay again.",
+    button: "Submit my question"
+  };
+  if (kind === "pass") return {
+    heading: "Your 30-day reading pass",
+    subtitle: "One payment. Access all ten included readings for 30 days. No subscription or automatic renewal.",
+    trust: "<span>30 days of access</span><span>No recurring charge</span>",
+    paid: "Payment received. Open your 30-day reading pass.",
+    button: "Open my 30-day pass"
+  };
+  return {
+    heading: "Your reading",
+    subtitle: "One payment. Follow your private access link after checkout.",
+    trust: "<span>One payment</span><span>Private access link</span>",
+    paid: "Payment received. Continue to your private access link.",
+    button: "Open my access link"
+  };
+}
+
 function guardedProduct(p){return !!p&&(p.id.startsWith('reading-')||p.id===QUESTION_BOOK);}
 let readingCheckoutRecorded=false;
 function recordReadingCheckout(){
@@ -220,13 +251,14 @@ function lockReadingInputs(locked){ emailEl.disabled=locked; if(codeEl) codeEl.d
     if (isReading) {
       document.body.classList.add("reading-checkout");
       $('codetoggle').hidden=true;$('codewrap').hidden=true;
-      document.querySelector("h1").textContent = "Your full reading";
-      document.querySelector(".checkout-sub").textContent = "Three-page PDF by Lawrence Lanoff. One payment. Download immediately.";
-      document.querySelector('.trust').innerHTML='<span>PDF to save and keep</span><span>Access link valid for one year</span>';
+      const copy = readingCheckoutCopy(product.id);
+      document.querySelector("h1").textContent = copy.heading;
+      document.querySelector(".checkout-sub").textContent = copy.subtitle;
+      document.querySelector('.trust').innerHTML=copy.trust;
       const proof=document.querySelectorAll('.guarantee');
       if(proof[1]) proof[1].hidden=true; // This testimonial refers to another book.
       const back=document.querySelector('.back');
-      if(back){ back.href='https://tantra-authority.com/test-v2.html'; back.textContent='Return to my card'; }
+      if(back){ back.href=readingKind(product.id)==='pass'?'reading-unlimited-30d-v2.html':'books/'; back.textContent=readingKind(product.id)==='pass'?'Return to pass details':'Return to books & readings'; }
       document.querySelector('.guarantee').innerHTML='30-day money-back guarantee. <a href="refunds.html">Read the refund policy</a>.';
       if (source.startsWith("buy:reading-")) beacon("qcheckout", source);
     }
@@ -366,10 +398,19 @@ go.addEventListener("click", async () => {
     if (r.ok && data.ok && data.accessUrl) {
       if(isGuarded){
         try{saveReadingAttempt(null);}catch(_){}
-        // The paid access link is available even if automatic navigation is interrupted.
-        form.style.display='none';say(product.id===QUESTION_BOOK?'Your ebook and meditations are ready.':'Your reading is ready.');done.style.display='block';
-        const access=document.createElement('a');access.textContent=product.id===QUESTION_BOOK?'Open my ebook and meditations':'Open and download my reading';access.href=data.accessUrl;
+        // Retain the paid link; do not send a question-based buyer straight into a generic download page.
+        form.style.display='none';done.style.display='block';
+        const copy = readingCheckoutCopy(product.id);
+        say(product.id===QUESTION_BOOK?'Your ebook and meditations are ready.':copy.paid);
+        const access=document.createElement('a');access.textContent=product.id===QUESTION_BOOK?'Open my ebook and meditations':copy.button;access.href=data.accessUrl;
+        if(readingKind(product.id)==='question'){
+          // Only label a known question-form response as submission. Never forge an order token or URL.
+          let questionForm = false;
+          try { const url = new URL(data.accessUrl, location.href); questionForm = url.protocol === 'https:' && url.hostname === 'reading-engine.soullight.workers.dev' && url.pathname === '/ask'; } catch (_) {}
+          if (!questionForm) access.textContent = "Open my private access link";
+        }
         done.replaceChildren(access);
+        if(readingKind(product.id)==='question')return; // Keep the next-step instructions and private link visible.
         window.location=data.accessUrl;return;
       }
       if (product && product.id.startsWith("reading-") && source.startsWith("buy:reading-")) beacon("qpaid", source);
@@ -395,7 +436,7 @@ go.addEventListener("click", async () => {
       } else {
         // Straight into the course page. Brief confirmation, then redirect.
         form.style.display = "none";
-        say(product.id.startsWith("reading-") ? "Your reading is ready. Opening your PDF access…" : "You’re in — opening your course…");
+        say(product.id.startsWith("reading-") ? readingCheckoutCopy(product.id).paid : "Payment received — opening your access page…");
         window.location = data.accessUrl;
       }
     } else if (r.status === 402 && (!isGuarded || data.error==='card_declined')) {
