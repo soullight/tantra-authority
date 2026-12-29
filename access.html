@@ -163,7 +163,7 @@ function wireRecover() {
       const r = await fetch(API + "/api/recover", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ email: document.getElementById("recover-email").value.trim() }) });
       const d = await r.json();
       if(r.ok && d.ok && d.sent){
-        out.textContent='Your reading access link has been sent to the purchase email. Check your inbox and spam folder.';
+        out.textContent='Check the purchase email for your access link. Check your inbox and spam folder.';
       }else if(r.ok && d.ok && d.found && d.link){
         out.innerHTML=`Found your <strong>${esc(d.title)}</strong>. <a href="${esc(d.link)}">Open it →</a>`;
       }else if(!r.ok){
@@ -206,6 +206,10 @@ function render(data) {
   COURSE_TILES = data.tiles && data.tiles.length ? data.tiles : null;
   const files = data.files || [];
   const media = files.filter((f) => f.type === "video" || f.type === "audio");
+  if (data.product === "45-minute-orgasm") {
+    const lesson = f => Number((String(f.key || f.name).match(/\bVideo\s+(\d+)\b/i) || [])[1]) || Number.MAX_SAFE_INTEGER;
+    media.sort((a,b) => lesson(a) - lesson(b));
+  }
   const docs = files.filter((f) => f.type === "doc" || f.type === "link");
   const n = media.length, noun = NOUN(data);
   const isBundle = docs.length > 0 && docs.every((f) => f.type === "link");   // bundle manifest — every row opens an item's own access page
@@ -233,7 +237,7 @@ function render(data) {
     <p class="course-live">Every one of these was recorded live — so the energy of each experience is transmitted, exactly as it moved through the room, into the recording.</p>`}
   </div>`;
 
-  html += `<div class="save-bar"><b>💾 This is your private link.</b> ${isPleasurePackage ? "Bookmark this access page. The access link works for one year; save the ebook and audio to keep your copies." : isReading ? "Bookmark this access page. Your link works for one year; the PDF you save is yours to keep." : "Bookmark it — it's how you return any time."}
+  html += `<div class="save-bar"><b>💾 This is your private link.</b> ${data.product === "45-minute-orgasm" ? "Bookmark this page. Your access link works for one year from purchase. Download the videos to keep them." : isPleasurePackage ? "Bookmark this access page. The access link works for one year; save the ebook and audio to keep your copies." : isReading ? "Bookmark this access page. Your link works for one year; the PDF you save is yours to keep." : "Bookmark it — it's how you return any time."}
     <input id="acc-link" readonly value="${esc(location.href)}"><button class="copy-btn" id="copy-link">Copy link</button></div>`;
 
   if (media.length) {
