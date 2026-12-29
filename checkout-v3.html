@@ -217,6 +217,10 @@ function lockReadingInputs(locked){ emailEl.disabled=locked; if(codeEl) codeEl.d
     product = (prodRes.products || []).find((p) => p.id === productId);
     if (!product) { $("prod-name").textContent = "Product not found."; return; }
 
+    if (product.id === "45-minute-orgasm") {
+      document.querySelector(".checkout-sub").textContent = "One payment · Seven videos to download and keep · No subscription";
+      document.querySelector(".trust").innerHTML = "<span>Instant access</span><span>Access link valid for one year</span><span>Secure checkout</span>";
+    }
     const isReading = product.id.startsWith("reading-");
     const isGuarded=guardedProduct(product);
     if (isReading) {
