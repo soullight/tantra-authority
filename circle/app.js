@@ -1,12 +1,10 @@
 const cfg = window.CIRCLE_FRONTDOOR || {};
-const memberApp = (cfg.memberApp || "https://connection-circle.apps.grok.bot").replace(/\/$/, "");
-const applyUrl = memberApp + (cfg.applyPath || "/apply");
+const applyUrl = "#apply";
+const applicationsUrl = cfg.applicationsUrl || "https://api.tantra-authority.com/api/circle-applications";
 
 document.getElementById("headline").textContent =
   cfg.headline || "Push your edges consciously. A safe, educated, ritual space to meet.";
 document.getElementById("circle-name").textContent = cfg.circleName || "Push Your Edges Consciously";
-document.getElementById("apply-hero").href = applyUrl;
-document.getElementById("apply-link").href = applyUrl;
 
 const PUBLIC_AXES = ["AR", "BG", "D", "PV", "OP", "RT", "S", "DM", "V"];
 
@@ -194,33 +192,120 @@ fetch("./quick-questions.json")
     pptCard.innerHTML = '<p class="error">The Quick PPT could not load.</p>';
   });
 
-document.getElementById("circle-form").action = applyUrl;
 const genderSelect = document.getElementById("gender");
 const cameraRow = document.getElementById("camera-row");
 genderSelect.onchange = () => {
   cameraRow.style.display = genderSelect.value === "woman" ? "flex" : "none";
 };
 
-document.getElementById("circle-form").onsubmit = (event) => {
-  event.preventDefault();
-  const status = document.getElementById("circle-status");
-  const displayName = document.getElementById("displayName").value.trim();
-  if (!document.getElementById("adult").checked) {
-    status.textContent = "Confirm you are 18 or older.";
-    return;
+let applicationSource = "apply";
+function markApplicationSource(source) {
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest && event.target.closest('a[href="#apply"]');
+    if (!link) return;
+    if (link.id === "apply-hero") applicationSource = "apply-hero";
+    else if (link.closest("#ppt-card")) applicationSource = "quiz-result";
+    else applicationSource = "apply";
+    setTimeout(() => {
+      const name = document.getElementById("apply-name");
+      if (name && !document.getElementById("apply-form").dataset.saved) name.focus({ preventScroll: true });
+    }, 0);
+  });
+}
+markApplicationSource();
+
+const circleApplyGender = document.getElementById("apply-gender");
+document.getElementById("ppt-card").addEventListener("change", (event) => {
+  if (event.target.id === "ppt-gender" && !circleApplyGender.value) {
+    const value = event.target.value;
+    circleApplyGender.value = value === "female" ? "woman" : value === "male" ? "man" : "";
   }
-  if (displayName.length < 2) {
-    status.textContent = "Add a name for the circle.";
-    return;
+});
+
+function savedCircleReading() {
+  try {
+    const saved = JSON.parse(localStorage.getItem("circle-quick-ppt") || "null");
+    if (!saved || !saved.axes) return null;
+    return {
+      code: saved.code,
+      axes: saved.axes,
+      summary: writeReading(saved.code, saved.axes)
+    };
+  } catch {
+    return null;
   }
-  const row = {
-    gender: genderSelect.value,
-    displayName,
-    cameraOff: genderSelect.value === "woman" && document.getElementById("cameraOff").checked,
-    savedAt: new Date().toISOString(),
+}
+
+function attachCircleForm(formId, fields) {
+  const form = document.getElementById(formId);
+  const status = document.getElementById(fields.status);
+  const button = form.querySelector('button[type="submit"]');
+  let sending = false;
+  form.onsubmit = async (event) => {
+    event.preventDefault();
+    if (sending || form.dataset.saved) return;
+    const name = document.getElementById(fields.name).value.trim();
+    const email = document.getElementById(fields.email).value.trim();
+    if (!document.getElementById(fields.adult).checked) {
+      status.textContent = "Confirm you are 18 or older.";
+      return;
+    }
+    if (name.length < 2) {
+      status.textContent = "Add a name for the circle.";
+      return;
+    }
+    if (!email || !document.getElementById(fields.email).checkValidity()) {
+      status.textContent = "Add a valid email address.";
+      return;
+    }
+    const params = new URLSearchParams(window.location.search);
+    const campaign = (params.get("src") || params.get("utm_source") || "").trim().slice(0, 100);
+    const payload = {
+      name,
+      email,
+      gender: document.getElementById(fields.gender).value || null,
+      adult: true,
+      quick_reading: savedCircleReading(),
+      source: fields.source || applicationSource,
+      campaign: campaign || null,
+      website: form.elements.website.value
+    };
+    if (formId === "apply-form" && !payload.gender && gender) {
+      payload.gender = gender === "female" ? "woman" : gender === "male" ? "man" : null;
+    }
+    sending = true;
+    button.disabled = true;
+    status.textContent = "Saving…";
+    try {
+      const response = await fetch(applicationsUrl, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+        credentials: "omit"
+      });
+      const result = await response.json().catch(() => null);
+      if (!response.ok || !result || result.ok !== true) {
+        throw new Error(result && result.error ? result.error : "Your application was not confirmed. Please try again.");
+      }
+      form.dataset.saved = "true";
+      status.textContent = "You're on the list. We'll email you when the circle opens.";
+      form.querySelectorAll("label, button").forEach((element) => { element.hidden = true; });
+    } catch (error) {
+      status.textContent = error instanceof TypeError
+        ? "Your application was not confirmed. Check your connection and try again."
+        : error.message;
+      button.disabled = false;
+    } finally {
+      sending = false;
+    }
   };
-  const prior = JSON.parse(localStorage.getItem("circle-signups") || "[]");
-  prior.push(row);
-  localStorage.setItem("circle-signups", JSON.stringify(prior));
-  window.location.assign(applyUrl);
-};
+}
+
+attachCircleForm("circle-form", {
+  name: "displayName", email: "circle-email", gender: "gender",
+  adult: "adult", status: "circle-status", source: "free-circle"
+});
+attachCircleForm("apply-form", {
+  name: "apply-name", email: "apply-email", gender: "apply-gender",
+  adult: "apply-adult", status: "apply-status", source: null
+});

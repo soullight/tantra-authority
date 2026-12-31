@@ -1,7 +1,5 @@
 window.CIRCLE_FRONTDOOR = {
-  memberApp: "https://connection-circle.apps.grok.bot",
-  applyPath: "/apply",
-  circlePath: "/online",
+  applicationsUrl: "https://api.tantra-authority.com/api/circle-applications",
   headline: "Push your edges consciously. A safe, educated, ritual space to meet.",
   circleName: "Push Your Edges Consciously",
 };

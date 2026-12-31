@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Push Your Edges Consciously · Tantra Authority</title>
   <meta name="description" content="Push your edges consciously. A safe, educated, ritual space to meet.">
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./config.js"></script>
+  <link rel="stylesheet" href="./styles.css?v=20261230-2">
+  <script src="./config.js?v=20261230-2"></script>
 </head>
 <body>
   <header class="site-header">
@@ -24,10 +24,10 @@
     <section class="hero">
       <p class="hero-eyebrow">Private · Invite only · Adults 18+</p>
       <h1 id="headline">Push your edges consciously. A safe, educated, ritual space to meet.</h1>
-      <p class="muted">The connection circle lives under Tantra Authority. Take the free Quick PPT, save a seat in the free circle, then apply to the member room.</p>
+      <p class="muted">The connection circle lives under Tantra Authority. Take the free Quick PPT, save a seat in the free circle, or apply to the member room.</p>
       <div class="actions">
         <a class="cta-button" href="#ppt">Take the Quick PPT</a>
-        <a class="cta-button secondary" id="apply-hero" href="https://connection-circle.apps.grok.bot/apply">Apply</a>
+        <a class="cta-button secondary" id="apply-hero" href="#apply">Apply</a>
       </div>
     </section>
 
@@ -40,7 +40,7 @@
     <section id="circle">
       <h2 id="circle-name">Push Your Edges Consciously</h2>
       <p class="muted">A free 60-minute online circle. Women may use any name and keep the camera off.</p>
-      <form class="card" id="circle-form">
+      <form class="card" id="circle-form" method="post" action="https://api.tantra-authority.com/api/circle-applications">
         <label>I am
           <select name="gender" id="gender">
             <option value="woman">Woman</option>
@@ -50,8 +50,12 @@
           </select>
         </label>
         <label>Name for the circle
-          <input name="displayName" id="displayName" required minlength="2">
+          <input name="displayName" id="displayName" autocomplete="name" required minlength="2" maxlength="100">
         </label>
+        <label>Email
+          <input type="email" name="email" id="circle-email" autocomplete="email" required maxlength="254">
+        </label>
+        <div class="hp-field" aria-hidden="true"><label>Leave this field empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
         <label class="check" id="camera-row">
           <input type="checkbox" id="cameraOff" checked>
           <span>Camera off is fine. Any name is fine.</span>
@@ -61,20 +65,43 @@
           <span>I am 18 or older.</span>
         </label>
         <button class="cta-button" type="submit">Save my seat</button>
-        <p class="muted" id="circle-status"></p>
+        <p class="muted" id="circle-status" role="status" aria-live="polite"></p>
       </form>
     </section>
 
     <section id="apply">
       <h2>Apply to the member circle</h2>
       <p class="muted">Invite only. The member room is private. After approval, paid membership is joined with USDC on Base.</p>
-      <p><a class="cta-button" id="apply-link" href="https://connection-circle.apps.grok.bot/apply">Apply</a></p>
+      <form class="card" id="apply-form" method="post" action="https://api.tantra-authority.com/api/circle-applications">
+        <label>I am
+          <select name="gender" id="apply-gender">
+            <option value="">Prefer not to say</option>
+            <option value="woman">Woman</option>
+            <option value="man">Man</option>
+            <option value="nonbinary">Nonbinary</option>
+            <option value="other">Other</option>
+          </select>
+        </label>
+        <label>Name
+          <input name="name" id="apply-name" autocomplete="name" required minlength="2" maxlength="100">
+        </label>
+        <label>Email
+          <input type="email" name="email" id="apply-email" autocomplete="email" required maxlength="254">
+        </label>
+        <div class="hp-field" aria-hidden="true"><label>Leave this field empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <label class="check">
+          <input type="checkbox" id="apply-adult" required>
+          <span>I am 18 or older.</span>
+        </label>
+        <button class="cta-button" type="submit">Apply</button>
+        <p class="muted" id="apply-status" role="status" aria-live="polite"></p>
+      </form>
     </section>
   </main>
 
   <footer>
-    <p>Tantra Authority · The connection circle · Adults 18+ · Demo front door</p>
+    <p>Tantra Authority · The connection circle · Adults 18+ · <a class="members-link" href="https://connection-circle.apps.grok.bot/">Members sign in</a></p>
   </footer>
-  <script src="./app.js"></script>
+  <script src="./app.js?v=20261230-2"></script>
 </body>
 </html>
