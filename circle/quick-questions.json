@@ -1,0 +1,159 @@
+[
+  {
+    "id": "ar1",
+    "tiers": [
+      "quick",
+      "standard",
+      "deep"
+    ],
+    "axis": "AR",
+    "type": "scale",
+    "text": "In partnered sex, do you prefer to direct what happens or to be carried by what happens?",
+    "left": "Always direct",
+    "right": "Always carried"
+  },
+  {
+    "id": "d1",
+    "tiers": [
+      "quick",
+      "standard",
+      "deep"
+    ],
+    "axis": "D",
+    "type": "scale",
+    "text": "In erotic energy, you're more direct and explicit, or more subtle and atmospheric.",
+    "left": "Direct, explicit",
+    "right": "Subtle, atmospheric"
+  },
+  {
+    "id": "op1",
+    "tiers": [
+      "quick",
+      "standard",
+      "deep"
+    ],
+    "axis": "OP",
+    "type": "choice",
+    "text": "Your ideal relationship structure is:",
+    "options": [
+      {
+        "value": 1,
+        "text": "Strict monogamy — one partner, fully exclusive"
+      },
+      {
+        "value": 2,
+        "text": "Monogamish — primarily monogamous with occasional flexibility"
+      },
+      {
+        "value": 3,
+        "text": "Open — committed primary, sexual openness with others"
+      },
+      {
+        "value": 4,
+        "text": "Polyamorous — multiple committed loving relationships"
+      },
+      {
+        "value": 5,
+        "text": "Solo by choice — no primary partnership; full sexual sovereignty"
+      }
+    ]
+  },
+  {
+    "id": "rt1",
+    "tiers": [
+      "quick",
+      "standard",
+      "deep"
+    ],
+    "axis": "RT",
+    "type": "scale",
+    "text": "For you, orgasm is the goal of sex, or one of several outcomes.",
+    "left": "The goal",
+    "right": "Not the point"
+  },
+  {
+    "id": "s1",
+    "tiers": [
+      "quick",
+      "standard",
+      "deep"
+    ],
+    "axis": "S",
+    "type": "scale",
+    "text": "Being submissive — in a controlled, consensual, trusted way — appeals to you.",
+    "left": "Not at all",
+    "right": "Intensely"
+  },
+  {
+    "id": "dm1",
+    "tiers": [
+      "quick",
+      "standard",
+      "deep"
+    ],
+    "axis": "DM",
+    "type": "scale",
+    "text": "Being dominant — in a caring, attentive, consensual way — appeals to you.",
+    "left": "Not at all",
+    "right": "Intensely"
+  },
+  {
+    "id": "v1",
+    "tiers": [
+      "quick",
+      "standard",
+      "deep"
+    ],
+    "axis": "V",
+    "type": "scale",
+    "text": "Your erotic appetite leans vanilla / classic / adventurous / edgy / extreme.",
+    "left": "Vanilla / classic",
+    "right": "Edge / extreme"
+  },
+  {
+    "id": "open1",
+    "tiers": [
+      "quick",
+      "standard",
+      "deep"
+    ],
+    "axis": "OPEN",
+    "type": "scale",
+    "text": "In life generally, your stance leans toward \"this is dangerous, be careful\" or \"this is interesting, let's see.\"",
+    "left": "Danger, be careful",
+    "right": "Interesting, let's see"
+  },
+  {
+    "id": "try1",
+    "tiers": [
+      "quick",
+      "standard",
+      "deep"
+    ],
+    "axis": "TRY",
+    "type": "choice",
+    "text": "When you try something new sexually and it doesn't click the first time, you typically:",
+    "options": [
+      {
+        "value": 1,
+        "text": "Try once and then it's over"
+      },
+      {
+        "value": 2,
+        "text": "Try maybe twice if the situation invites"
+      },
+      {
+        "value": 3,
+        "text": "Try a few times before deciding"
+      },
+      {
+        "value": 4,
+        "text": "Try 4-5 times before deciding"
+      },
+      {
+        "value": 5,
+        "text": "Try many times — the body learns slowly sometimes"
+      }
+    ]
+  }
+]
