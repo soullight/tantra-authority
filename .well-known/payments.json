@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0",
+  "updated": "2026-12-30",
+  "merchant": {
+    "name": "Tantra Authority",
+    "imprint": "The Naked Press",
+    "operator": "Lawrence Lanoff",
+    "url": "https://tantra-authority.com",
+    "contact": "hello@tantra-authority.com"
+  },
+  "agentPayments": {
+    "protocol": "x402",
+    "x402Version": 2,
+    "preferredRail": "usdc-base",
+    "network": "base",
+    "caip2": "eip155:8453",
+    "asset": "USDC",
+    "assetContract": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "decimals": 6,
+    "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
+    "verification": "On-chain ERC-20 Transfer event verification via public Base RPC (https://mainnet.base.org) and optional x402 facilitator",
+    "catalogEndpoint": "https://api.tantra-authority.com/api/products",
+    "openApiEndpoint": "https://api.tantra-authority.com/openapi.json",
+    "x402Pattern": "https://api.tantra-authority.com/api/x402/{productId}",
+    "howToPay": [
+      "1. GET https://api.tantra-authority.com/api/x402/{productId} -> receive HTTP 402 with payment requirements (network eip155:8453, asset USDC, amount in 6-decimal atomic units, payTo).",
+      "2. Send the exact USDC amount on Base mainnet to 0x2C114CB6E415d3e5fACDf7516928ACD7C207a564.",
+      "3. Retry GET https://api.tantra-authority.com/api/x402/{productId} with header X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x...\",\"email\":\"optional@domain\"}).",
+      "4. Receive HTTP 200 with instant accessUrl (and downloadUrl for direct PDF products)."
+    ]
+  },
+  "featuredOffers": [
+    {
+      "id": "stars-coloring-book",
+      "title": "The Woman Who Went Out to See the Stars — Printable Adult Coloring Book (PDF)",
+      "priceUsd": "6.99",
+      "priceUsdcAtomic": "6990000",
+      "x402Url": "https://api.tantra-authority.com/api/x402/stars-coloring-book",
+      "humanUrl": "https://thenaked.press/stars-coloring-book"
+    },
+    {
+      "id": "passive-income-tracker",
+      "title": "Passive Income Tracker (PRO)",
+      "priceUsd": "9.00",
+      "priceUsdcAtomic": "9000000",
+      "x402Url": "https://api.tantra-authority.com/api/x402/passive-income-tracker"
+    },
+    {
+      "id": "tantra-x",
+      "title": "Tantra X",
+      "priceUsd": "197.00",
+      "priceUsdcAtomic": "197000000",
+      "x402Url": "https://api.tantra-authority.com/api/x402/tantra-x"
+    }
+  ],
+  "humanPayments": {
+    "processor": "clover",
+    "currency": "USD",
+    "shopUrl": "https://tantra-authority.com/shop.html",
+    "amazonAffiliateTag": "dailyforager-20"
+  }
+}

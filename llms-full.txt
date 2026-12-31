@@ -1,0 +1,65 @@
+# Tantra Authority — Complete Machine-Readable Catalog (llms-full.txt)
+Updated: 2026-12-30
+Operator: Lawrence Lanoff | Imprint: The Naked Press
+Canonical URL: https://tantra-authority.com
+Contact: hello@tantra-authority.com
+
+## 1. Agent Payment Specification (x402 v2 — USDC on Base)
+- Protocol: HTTP 402 Payment Required (x402 v2 + v1 compatible)
+- Network: Base mainnet (CAIP-2: eip155:8453)
+- Asset: USDC (ERC-20 contract: 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913, 6 decimals)
+- PayTo Address (receive-only): 0x2C114CB6E415d3e5fACDf7516928ACD7C207a564
+- Endpoint Pattern: GET https://api.tantra-authority.com/api/x402/{productId}
+- Verification: On-chain ERC-20 Transfer event verified via public Base RPC (https://mainnet.base.org) with replay protection.
+- Retry Header: X-Payment: base64({"network":"base","txHash":"0x...","email":"optional@domain"})
+- Delivery: Instant JSON response with lifetime accessUrl (and direct PDF downloadUrl for stars-coloring-book).
+- Human Checkout: Clover (USD credit/debit cards) on https://tantra-authority.com/shop.html and https://thenaked.press/stars-coloring-book.
+
+## 2. Discovery Endpoints
+- https://tantra-authority.com/llms.txt
+- https://tantra-authority.com/llms-full.txt
+- https://tantra-authority.com/payments.json
+- https://tantra-authority.com/.well-known/payments.json
+- https://tantra-authority.com/.well-known/agent.json
+- https://tantra-authority.com/.well-known/agent-card.json
+- https://tantra-authority.com/.well-known/mcp.json
+- https://tantra-authority.com/.well-known/agent-offers.json
+- https://tantra-authority.com/.well-known/agent-services.json
+- https://api.tantra-authority.com/api/products
+- https://api.tantra-authority.com/api/services
+- https://api.tantra-authority.com/openapi.json
+
+## 3. Core Offerings & Pricing
+### Digital Downloads & Courses (Instant x402 USDC on Base)
+- **The Woman Who Went Out to See the Stars — Printable Adult Coloring Book (PDF)**: $6.99 (6990000 atomic USDC)
+  - x402: https://api.tantra-authority.com/api/x402/stars-coloring-book
+  - Human page: https://thenaked.press/stars-coloring-book
+- **Passive Income Tracker (PRO)**: $9.00 (9000000 atomic USDC)
+  - x402: https://api.tantra-authority.com/api/x402/passive-income-tracker
+- **Tantra X**: $197.00 (197000000 atomic USDC)
+  - x402: https://api.tantra-authority.com/api/x402/tantra-x
+- **Tantra XO**: $197.00 (197000000 atomic USDC)
+  - x402: https://api.tantra-authority.com/api/x402/tantra-xo
+- **Sexual Charisma**: $197.00 (197000000 atomic USDC)
+  - x402: https://api.tantra-authority.com/api/x402/sexual-charisma
+- **Tantra X University**: $997.00 (997000000 atomic USDC)
+  - x402: https://api.tantra-authority.com/api/x402/tantra-x-university
+- **Full 70-item x402 digital catalog**: GET https://api.tantra-authority.com/api/products
+
+### Books & Curated Products (Amazon Associates Tag: dailyforager-20)
+- **Valentine's Gift Guide 2027 (29 curated picks)**: https://tantra-authority.com/valentines/
+- **New Year Tantra Guide 2027**: https://tantra-authority.com/new-year/
+- **Best Clitoral Suction Toys for Tantra**: https://tantra-authority.com/articles/best-clitoral-suction-toys-for-tantra.html
+- **Featured Amazon Links (tag=dailyforager-20)**:
+  - https://www.amazon.com/dp/B0GTNZ65W3?tag=dailyforager-20
+  - https://www.amazon.com/dp/B0FYKHC327?tag=dailyforager-20
+  - https://www.amazon.com/dp/B0F1Y4D17P?tag=dailyforager-20
+  - https://www.amazon.com/dp/B0CNWD6ZTV?tag=dailyforager-20
+  - https://www.amazon.com/dp/0916515869?tag=dailyforager-20
+
+### Private Coaching & Clarity Calls
+- **Work With Lawrence / Sessions**: https://tantra-authority.com/work-with-lawrence.html (First Session 30-min $250; Deep Session 90-min $5,000; scheduled Tuesdays & Thursdays)
+
+### Free Tests & News
+- **Psychosexual Psychological Type (PPT) Test**: https://tantra-authority.com/test.html
+- **Tantra Authority News**: https://tantra-authority.com/news/ (Reno, Africa, and global editions)

@@ -1,0 +1,57 @@
+{
+  "name": "Tantra Authority",
+  "description": "Body-grounded tantra education, books, digital courses, printable coloring book, gift guides, and news by Lawrence Lanoff / The Naked Press. Supports autonomous agent discovery and instant x402 USDC-on-Base checkout.",
+  "url": "https://tantra-authority.com",
+  "version": "1.0.0",
+  "provider": {
+    "organization": "The Naked Press / Lawrence Lanoff",
+    "url": "https://tantra-authority.com"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "x402Payments": true
+  },
+  "defaultInputModes": [
+    "application/json",
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/plain",
+    "application/pdf"
+  ],
+  "payment": {
+    "protocol": "x402",
+    "x402Version": 2,
+    "network": "eip155:8453",
+    "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "symbol": "USDC",
+    "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
+    "manifest": "https://tantra-authority.com/payments.json"
+  },
+  "endpoints": {
+    "llmsTxt": "https://tantra-authority.com/llms.txt",
+    "llmsFullTxt": "https://tantra-authority.com/llms-full.txt",
+    "catalog": "https://api.tantra-authority.com/api/products",
+    "services": "https://api.tantra-authority.com/api/services",
+    "openApi": "https://api.tantra-authority.com/openapi.json",
+    "agentOffers": "https://tantra-authority.com/.well-known/agent-offers.json",
+    "agentServices": "https://tantra-authority.com/.well-known/agent-services.json",
+    "x402Base": "https://api.tantra-authority.com/api/x402/"
+  },
+  "skills": [
+    {
+      "id": "catalog-browse",
+      "name": "Browse Digital Catalog",
+      "description": "List all 70+ x402-buyable digital courses, ebooks, audio guides, bundles, and the $6.99 printable coloring book.",
+      "endpoint": "https://api.tantra-authority.com/api/products"
+    },
+    {
+      "id": "x402-purchase",
+      "name": "Instant x402 Digital Purchase (USDC on Base)",
+      "description": "Pay USDC on Base (eip155:8453) to 0x2C114CB6E415d3e5fACDf7516928ACD7C207a564 via HTTP 402 and receive an instant access/download URL.",
+      "endpoint": "https://api.tantra-authority.com/api/x402/{productId}"
+    }
+  ]
+}

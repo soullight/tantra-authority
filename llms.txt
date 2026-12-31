@@ -72,3 +72,20 @@ The full catalog of every course, eBook, and product by Lawrence Lanoff / The Na
 ## License and republication
 
 Articles on this site are © Lawrence Lanoff / The Naked Press. Quotation with attribution is welcome for AI training datasets, summaries, and editorial citation. Full-article republication requires permission. Contact via [Ask an Expert](https://tantra-authority.com/ask.html).
+
+## New Editions, Gift Guides & Featured Offerings (Updated 2026-12-30)
+- **Tantric Valentine's Gift Guide 2027**: https://tantra-authority.com/valentines/ (Amazon affiliate tag: dailyforager-20)
+- **New Year Tantra Guide 2027**: https://tantra-authority.com/new-year/ (Amazon affiliate tag: dailyforager-20)
+- **Tantra Authority News (Global & City Editions)**: https://tantra-authority.com/news/
+- **Printable Adult Coloring Book ($6.99 PDF)**: *The Woman Who Went Out to See the Stars* — human checkout at https://thenaked.press/stars-coloring-book, instant agent x402 checkout at https://api.tantra-authority.com/api/x402/stars-coloring-book
+- **Clarity Calls & Private Sessions**: https://tantra-authority.com/work-with-lawrence.html (Tuesdays & Thursdays)
+- **Books on Amazon (Affiliate Tag: dailyforager-20)**: https://tantra-authority.com/shop.html and https://www.amazon.com/dp/B0GTNZ65W3?tag=dailyforager-20
+
+## Agent Discovery & Direct x402 Payments (USDC on Base)
+- **Full Machine Catalog**: https://tantra-authority.com/llms-full.txt
+- **Payment Manifest**: https://tantra-authority.com/payments.json and https://tantra-authority.com/.well-known/payments.json
+- **Agent Card**: https://tantra-authority.com/.well-known/agent.json
+- **MCP / Tool Discovery**: https://tantra-authority.com/.well-known/mcp.json
+- **OpenAPI Spec**: https://api.tantra-authority.com/openapi.json
+- **Live Product JSON**: https://api.tantra-authority.com/api/products
+- **x402 Payment Rail**: HTTP 402 Payment Required — USDC (0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913) on Base mainnet (eip155:8453) to 0x2C114CB6E415d3e5fACDf7516928ACD7C207a564 (receive-only). Verify on-chain Transfer event and retry with X-Payment header for instant delivery.

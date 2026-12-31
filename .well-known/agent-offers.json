@@ -192,7 +192,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=passive-income-tracker",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -355,7 +355,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=tantra-x",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -418,7 +418,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=tantra-x-university",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -481,7 +481,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=sexual-charisma",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -544,7 +544,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=tantra-xo",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -607,7 +607,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=chakra-healing",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -670,7 +670,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=open-relationship-blueprint",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -733,7 +733,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=infinite-mind",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -796,7 +796,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=course-in-freedom",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -859,7 +859,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=45-minute-orgasm",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -922,7 +922,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=awaken-sexually",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -985,7 +985,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=tantra-for-women-book",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -1048,7 +1048,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=tantra-for-women-book-b",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -1111,7 +1111,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=chakra-healing-book",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -1174,7 +1174,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=hard-alone-soft-with-her",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -1237,7 +1237,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=hard-alone-soft-with-her-b",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -1300,7 +1300,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=get-out-of-your-head",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -1363,7 +1363,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=sexual-superpowers",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -1426,7 +1426,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=sg-ridgeline",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -1489,7 +1489,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=sg-dune-horizon",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -1552,7 +1552,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=sg-summit",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -1615,7 +1615,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=sg-dune-sweep",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -1678,7 +1678,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=meditations-vol1",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -1741,7 +1741,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=cashflow-code",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -1804,7 +1804,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=prophets",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -1867,7 +1867,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=energetic-reality",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -1930,7 +1930,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=deep-clearing",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -1993,7 +1993,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=heart-of-god",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -2056,7 +2056,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=stir-integration",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -2119,7 +2119,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=50-laws-of-sexual-power",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -2182,7 +2182,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=5-minute-meditation",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -2245,7 +2245,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=prophets-training-manual",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -2308,7 +2308,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=energy-sex",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -2371,7 +2371,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=radical-self-acceptance",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -2434,7 +2434,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=free-yourself-from-fear-book",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -2497,7 +2497,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=mind-stop-book",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -2560,7 +2560,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=ai-operator-kit",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -2623,7 +2623,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=lazy-getting-rich-audiobook",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -2686,7 +2686,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=lazy-getting-rich-ai-audiobook",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -2749,7 +2749,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=tantra-for-men-book",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -2812,7 +2812,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=reignite-your-desire-book",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -2875,7 +2875,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=infinite-mind-book",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -2938,7 +2938,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=symbolic-mind-book",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -3001,7 +3001,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=true-power-of-myth-book",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -3064,7 +3064,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=open-relationship-blueprint-book",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -3126,7 +3126,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=reading-sovereign",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -3188,7 +3188,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=reading-architect",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -3250,7 +3250,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=reading-wild-one",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -3312,7 +3312,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=reading-magician",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -3374,7 +3374,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=reading-flame",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -3436,7 +3436,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=reading-oracle",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -3498,7 +3498,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=reading-dreamer",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -3560,7 +3560,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=reading-mystic",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -3622,7 +3622,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=psyche-reading",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -3684,7 +3684,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=shadow-reading",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -3747,7 +3747,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=agent-ready-kit",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -3810,7 +3810,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=two-breaths-away",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -3873,7 +3873,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=psychological-clitorectomy-book",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -3935,7 +3935,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=ai-and-the-soul",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -3998,7 +3998,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=pleasure-mindset-book",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -4076,7 +4076,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=complete-ebook-library",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -4150,7 +4150,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=bundle-starter-library",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -4246,7 +4246,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=bundle-complete-library",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -4370,7 +4370,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=bundle-everything",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -4444,7 +4444,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=reading-unlimited-30d",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."
@@ -4506,7 +4506,7 @@
         "schemes": [
           "exact"
         ],
-        "payTo": "0xa8c3cd00daeded3e9440be2dc812d61bf14a39c6",
+        "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564",
         "humanCheckoutUrl": "https://tantra-authority.com/checkout.html?product=reading-financial-potential",
         "ap2MandateRequired": false,
         "note": "Agent-native: GET the x402Endpoint → HTTP 402 with USDC-on-Base payment requirements → pay → retry with X-Payment: base64({\"network\":\"base\",\"txHash\":\"0x…\",\"email\":\"optional\"}). Settlement verified ON-CHAIN, replay-guarded; the access link returns. Humans use the card checkout."

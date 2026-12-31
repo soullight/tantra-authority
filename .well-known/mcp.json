@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0",
+  "name": "tantra-authority-catalog",
+  "description": "Discovery manifest for Tantra Authority / The Naked Press catalog and x402 USDC-on-Base agent commerce.",
+  "homepage": "https://tantra-authority.com",
+  "openApiUrl": "https://api.tantra-authority.com/openapi.json",
+  "catalogUrl": "https://api.tantra-authority.com/api/products",
+  "paymentsUrl": "https://tantra-authority.com/payments.json",
+  "mcpRepo": "https://github.com/soullight/mcp-tantra-authority-catalog",
+  "payment": {
+    "protocol": "x402",
+    "network": "eip155:8453",
+    "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "payTo": "0x2C114CB6E415d3e5fACDf7516928ACD7C207a564"
+  }
+}

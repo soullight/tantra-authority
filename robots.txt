@@ -66,3 +66,17 @@ Allow: /
 # Sitemap
 Sitemap: https://tantra-authority.com/sitemap.xml
 Sitemap: https://tantra-authority.com/llms.txt
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+# Agent Discovery
+# llms.txt: https://tantra-authority.com/llms.txt
+# llms-full.txt: https://tantra-authority.com/llms-full.txt
+# payments.json: https://tantra-authority.com/payments.json
